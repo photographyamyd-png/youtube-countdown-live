@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YouTube Launch Countdown Live</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap');
 :root{--font-display:"Archivo Black","Archivo",system-ui,sans-serif;--font-sans:"Archivo",system-ui,sans-serif;color-scheme:dark;--bg:#160a2e;--surface:#241145;--text:#fff7ed;--dim:#c9b8f5;--border:#452a7d;--accent:#ffd60a;--on-accent:#160a2e;--radius:20px}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-sans)}
 button{min-height:2.75rem;font-family:inherit}
@@ -80,16 +80,83 @@ footer{margin-top:3rem;text-align:center}
 footer .f1{margin:0;font-family:var(--font-display);font-size:1.25rem;line-height:1.75rem;text-transform:uppercase}
 footer .f1 span{color:#ff4d6d}
 footer .f2{margin:.5rem 0 0;font-size:.875rem;line-height:1.25rem;font-weight:500;color:var(--dim)}
+
+
+.hypeTop{--ybg:#ffd60a;--ybg2:#ffb703;--yink:#14102e;--ypaper:#fffdf4;--yred:#ff0033;--yblue:#2563ff;--ycyan:#00c2ff;--ypurple:#7b2ff7;--ygreen:#00b36b;--ypink:#ff4fa3;--ycard:#fffdf4;--ymuted:#4a4370;--yshadow:#14102e;background:radial-gradient(circle at 12% 8%,rgba(255,0,51,.28) 0 90px,transparent 91px),radial-gradient(circle at 92% 22%,rgba(0,194,255,.35) 0 110px,transparent 111px),radial-gradient(circle at 85% 78%,rgba(255,79,163,.28) 0 90px,transparent 91px),linear-gradient(160deg,var(--ybg),var(--ybg2));color:var(--yink);font-family:"Archivo",system-ui,sans-serif;margin:0 -1rem;padding:28px 18px 48px;border-radius:0 0 28px 28px}
+.hypeTop .kicker{display:inline-flex;align-items:center;gap:8px;background:var(--yink);color:var(--ybg);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12px;padding:8px 14px;border-radius:999px;transform:rotate(-1.5deg)}
+.hypeTop .dot{width:9px;height:9px;border-radius:50%;background:var(--yred);animation:ypulse 1.2s infinite}@keyframes ypulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.55}}
+.hypeTop h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;line-height:.92;font-size:clamp(52px,11vw,118px);margin:18px 0 6px;letter-spacing:-.01em;text-transform:uppercase;text-align:left}
+.hypeTop h1 .red{color:var(--yred);-webkit-text-stroke:2px var(--yink);paint-order:stroke fill}.hypeTop h1 .outline{color:transparent;-webkit-text-stroke:2.5px var(--yink)}
+.hypeTop .sub{font-size:clamp(17px,2.6vw,22px);font-weight:700;max-width:640px;line-height:1.35;margin:10px 0 0;color:var(--yink)}
+.hypeTop .sub b{background:var(--yink);color:#ffd60a;padding:1px 8px;border-radius:6px;white-space:nowrap}
+.hypeTop .hero-grid{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.hypeTop .play{width:clamp(104px,20vw,168px);height:clamp(104px,20vw,168px);border-radius:50%;border:4px solid var(--yink);background:var(--yred);color:#fff;box-shadow:8px 8px 0 var(--yshadow);display:grid;place-items:center;transition:transform .15s;cursor:pointer}
+.hypeTop .play:hover{transform:rotate(-4deg) scale(1.04)}.hypeTop .play svg{width:44%;height:44%;margin-left:8%}
+.hypeTop .play-label{text-align:center;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-top:10px}
+@media(max-width:640px){.hypeTop .hero-grid{grid-template-columns:1fr}.hypeTop .play-wrap{justify-self:start;display:flex;align-items:center;gap:14px}.hypeTop .play-label{text-align:left;margin:0}}
+.hypeTop .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0 16px}
+.hypeTop .tile{border:4px solid var(--yink);border-radius:22px;padding:18px 8px 14px;text-align:center;color:#fff;box-shadow:7px 7px 0 var(--yshadow)}
+.hypeTop .tile:nth-child(1){background:var(--yred);transform:rotate(-1.2deg)}.hypeTop .tile:nth-child(2){background:var(--yblue);transform:rotate(1deg)}.hypeTop .tile:nth-child(3){background:var(--ypurple);transform:rotate(-.8deg)}.hypeTop .tile:nth-child(4){background:var(--ygreen);transform:rotate(1.2deg)}
+.hypeTop .tile .num{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(44px,10vw,92px);line-height:1;font-variant-numeric:tabular-nums}
+.hypeTop .tile .lab{font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:clamp(11px,2vw,14px);margin-top:6px}
+@media(max-width:560px){.hypeTop .tiles{grid-template-columns:repeat(2,1fr);gap:12px}}
+.hypeTop .deadline{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--ycard);border:3px solid var(--yink);border-radius:16px;padding:14px 18px;font-weight:800;box-shadow:5px 5px 0 var(--yshadow)}
+.hypeTop .deadline .when{font-size:clamp(16px,3vw,21px)}.hypeTop .deadline .left{color:var(--yred)}
+.hypeTop .bar{height:16px;border:3px solid var(--yink);border-radius:999px;background:var(--ycard);overflow:hidden;margin-top:14px;box-shadow:none}
+.hypeTop .bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--yred) 0 14px,var(--ypink) 14px 28px);transition:width 1s linear}
+.hypeTop .bar-note{font-size:13px;font-weight:700;color:var(--ymuted);margin-top:7px}
+.hypeTop section{margin-top:44px}.hypeTop h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(30px,6vw,48px);line-height:1;margin:0 0 16px}
+.hypeTop .prizes{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:640px){.hypeTop .prizes{grid-template-columns:1fr}}
+.hypeTop .prize{border:4px solid var(--yink);border-radius:24px;padding:24px;box-shadow:7px 7px 0 var(--yshadow);text-align:left}
+.hypeTop .prize.cash{background:var(--ygreen);color:#fff;transform:rotate(-.8deg)}.hypeTop .prize.pride{background:var(--ypink);color:#fff;transform:rotate(.8deg)}
+.hypeTop .prize .big{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(46px,9vw,76px);line-height:.95}
+.hypeTop .prize p{font-weight:700;font-size:17px;line-height:1.4;margin:10px 0 0}
+.hypeTop .rules{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}@media(max-width:760px){.hypeTop .rules{grid-template-columns:1fr}}
+.hypeTop .rule{background:var(--ycard);border:3px solid var(--yink);border-radius:18px;padding:18px;box-shadow:5px 5px 0 var(--yshadow);text-align:left}
+.hypeTop .rule .n{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:30px;color:var(--yred)}
+.hypeTop .rule h3{margin:4px 0 6px;font-size:18px;font-family:"Archivo",sans-serif;text-transform:none}
+.hypeTop .rule p{margin:0;color:var(--ymuted);font-weight:600;line-height:1.45}
+.hypeTop .mission{background:var(--yink);color:#fff7d6;border:4px solid var(--yink);border-radius:24px;padding:26px;box-shadow:7px 7px 0 var(--yshadow);text-align:left}
+.hypeTop .mission .tag{font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:var(--ycyan)}
+.hypeTop .mission .task{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(26px,5.4vw,42px);line-height:1.08;margin:8px 0}
+.hypeTop .mission p{margin:0;font-weight:600;opacity:.85;line-height:1.45;max-width:620px}
+.hypeTop footer{margin-top:48px;text-align:center;font-weight:800;letter-spacing:.06em}
+.hypeTop footer .hype{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(20px,4vw,30px);text-transform:uppercase}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:50}
 </style></head><body>
 <div class="stripe" aria-hidden="true"><div style="background:#ffd60a"></div><div style="background:#ff4d6d"></div><div style="background:#22d3ee"></div><div style="background:#a3e635"></div><div style="background:#e879f9"></div><div style="background:#fb923c"></div></div>
 <main>
-<header>
-<div class="eyebrow">Liam Aiydn + Jayden · first video</div>
-<h1>No more<br><span>overthinking.</span></h1>
-<p class="sub">The channel launches <strong>Thursday, January 14, 2027 at 6:00 PM</strong>. Rough and posted beats perfect and planned, every time.</p>
-</header>
-<section class="count" aria-label="Countdown to launch"><div id="countdown"></div>
-<div class="pills"><span class="pill reward">Reward: $100 each + pride</span><span class="pill p2">Phone is fine</span><span class="pill p3">No re-editing after publish</span></div>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+<section class="hypeTop" aria-label="Launch hype countdown">
+  <div class="hero-grid"><div>
+      <span class="kicker"><span class="dot"></span> Live countdown · No more “someday”</span>
+      <h1 id="headline">First<br><span class="red">video.</span><br><span class="outline">Post it.</span></h1>
+      <p class="sub">You two have talked about this channel forever. The talking ends <b>Thursday, Jan 14 at 6:00 PM</b> — first video up, no re-editing, no “one more week.”</p>
+    </div><div class="play-wrap">
+      <button class="play" id="playBtn" type="button" aria-label="Tap for hype"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.8v16.4c0 .9 1 1.5 1.8 1L21 13a1.2 1.2 0 0 0 0-2L7.8 2.8C7 2.3 6 2.9 6 3.8Z"/></svg></button>
+      <div class="play-label" id="playLabel">Tap for hype</div>
+    </div></div>
+  <div class="tiles" role="timer" aria-label="Time remaining until January 14 at 6 PM">
+    <div class="tile" id="tileD"><div class="num" id="dNum">–</div><div class="lab">Days</div></div>
+    <div class="tile" id="tileH"><div class="num" id="hNum">–</div><div class="lab">Hours</div></div>
+    <div class="tile"><div class="num" id="mNum">–</div><div class="lab">Minutes</div></div>
+    <div class="tile"><div class="num" id="sNum">–</div><div class="lab">Seconds</div></div>
+  </div>
+  <div class="deadline"><span class="when">📅 Thursday, January 14 · 6:00 PM sharp</span><span class="left" id="leftLine">counting…</span></div>
+  <div class="bar" aria-hidden="true"><i id="barFill"></i></div><div class="bar-note" id="barNote"></div>
+  <section aria-labelledby="prizeH"><h2 id="prizeH">What’s on the line</h2>
+    <div class="prizes">
+      <div class="prize cash"><div class="big">$100<br>each</div><p>Cash in hand for both of you the moment that first video is live. Not “filmed.” Not “almost ready.” <b>Live.</b></p></div>
+      <div class="prize pride"><div class="big">Plus<br>pride</div><p>The forever kind. “We actually did it” beats “we almost started a channel” every single time. This one doesn’t expire.</p></div>
+    </div>
+    <div class="rules">
+      <div class="rule"><div class="n">01</div><h3>Done &gt; perfect</h3><p>A rough first video that exists beats a perfect one that lives in your heads.</p></div>
+      <div class="rule"><div class="n">02</div><h3>No re-editing spiral</h3><p>Film it, cut the dead air, post it. Video #2 is where you get fancy.</p></div>
+      <div class="rule"><div class="n">03</div><h3>6 PM means 6 PM</h3><p>Jan 14, 6:00 PM, link sent to Mom. That’s the whole assignment.</p></div>
+    </div></section>
+  <section aria-labelledby="missionH"><div class="mission"><div class="tag" id="missionTag">Today’s mission</div><div class="task" id="missionTask">—</div><p id="missionWhy">One small move a day. That’s how this actually happens.</p></div></section>
+  <footer><div class="hype" id="hypeLine">Stop planning. Start filming.</div><p>Jan 14 · 6:00 PM · $100 each · plus pride 🏆</p></footer>
 </section>
 <section class="progress" aria-label="Launch progress">
 <div class="prow"><h2 id="progtitle">0 of 10 steps done</h2><p class="right" id="progright">Loading your progress…</p></div>
@@ -112,12 +179,24 @@ function doneCount(){return STEPS.filter(s=>saved[s.key]?.done).length}
 function nextIndex(){return STEPS.findIndex(s=>!saved[s.key]?.done)}
 function renderCountdown(){
   const remaining=Math.max(0,LAUNCH_MS-Date.now());
-  const el=document.getElementById('countdown');
-  if(remaining<=0){el.innerHTML='<p class="launched">'+"It's time. Publish it."+'</p>';return}
   const totalSec=Math.floor(remaining/1000);
   const days=Math.floor(totalSec/86400),hours=Math.floor(totalSec%86400/3600),minutes=Math.floor(totalSec%3600/60),seconds=totalSec%60;
-  const blocks=[{v:String(days),label:days===1?'day':'days',bg:'#6d28d9',ink:'#ffffff'},{v:String(hours).padStart(2,'0'),label:'hours',bg:'#ff4d6d',ink:'#ffffff'},{v:String(minutes).padStart(2,'0'),label:'minutes',bg:'#ffd60a',ink:'#160a2e'},{v:String(seconds).padStart(2,'0'),label:'seconds',bg:'#22d3ee',ink:'#160a2e'}];
-  el.innerHTML='<div class="tiles">'+blocks.map(b=>`<div class="tile" style="background:${b.bg};color:${b.ink}"><b>${b.v}</b><i>${b.label}</i></div>`).join('')+'</div>';
+  const pad=n=>String(n).padStart(2,'0');
+  document.getElementById('dNum').textContent=days;
+  document.getElementById('hNum').textContent=pad(hours);
+  document.getElementById('mNum').textContent=pad(minutes);
+  document.getElementById('sNum').textContent=pad(seconds);
+  document.getElementById('leftLine').textContent=remaining<=0?"🎉 IT’S LIVE O’CLOCK — publish it!":days+" days · "+Math.floor(totalSec/3600)+" total hours left";
+  if(remaining<=0)document.getElementById('headline').innerHTML="It’s<br><span class=\"red\">time.</span><br><span class=\"outline\">Post it.</span>";
+  const SPRINT_START=new Date("2026-12-30T23:27:00-05:00").getTime();
+  const pct=Math.min(100,Math.max(0,(Date.now()-SPRINT_START)/(LAUNCH_MS-SPRINT_START)*100));
+  document.getElementById('barFill').style.width=pct.toFixed(2)+"%";
+  document.getElementById('barNote').textContent=pct>=100?"Sprint complete. 🏁":"Two-week sprint: "+pct.toFixed(1)+"% of the way to launch.";
+  const MISSIONS=[[14,"Pick the idea. 10 minutes, timer on.","No research spiral. The first decent idea wins — you can make a better video next week, but only if this one exists."],[13,"Name the channel. Good enough wins.","Say names out loud until one doesn’t make you cringe. Lock it in today; you can rebrand later, you can’t post to a channel that doesn’t exist."],[12,"Film a 60-second ugly draft.","Phone camera, bad lighting, whatever. Prove to yourselves that filming takes minutes, not a production crew."],[11,"Write the opening line.","Just the first 10 seconds. If the hook works, the rest of the video has somewhere to go."],[10,"Film the real thing, take one.","Full run-through, start to finish. It will be rough. Rough is the assignment."],[9,"Watch it once. Fix only the worst bit.","One pass, one fix. Not twelve. The re-editing spiral is the enemy, not the video."],[8,"Make the thumbnail. Big face, 3 words.","That’s the whole formula. Screenshot a funny frame, add three loud words, done."],[7,"One week left. Film take two if you must.","Only if take one truly fell apart. Otherwise, you’re ahead — start planning video #2."],[6,"Write the title and description.","Curiosity in the title, plain words in the description. Ten minutes, then stop touching it."],[5,"Show one person. Just one.","Send it to someone you trust and ask: “Would you click this?” Then believe their first answer."],[4,"Upload it as unlisted.","Get it onto YouTube now so launch day is one click, not a tech emergency at 5:58 PM."],[3,"Check it on a phone, sound on.","Titles readable? Audio clear? If yes, it’s ready. If no, fix that one thing only."],[2,"Final polish. Then hands off.","After today the video is finished, whether it feels finished or not."],[1,"Tomorrow. 6 PM. Deep breath.","Everything’s uploaded and ready. Tomorrow you just press publish and collect."],[0,"TODAY. Publish by 6:00 PM.","No re-editing, no cold feet. Hit publish, send Mom the link, claim your $100 each — plus pride."]];
+  let mi=MISSIONS[MISSIONS.length-1];for(const m of MISSIONS){if(days>=m[0]){mi=m;break}}
+  document.getElementById('missionTag').textContent=remaining<=0?"Launch day mission":"Today’s mission · "+(days===0?"launch day":days+(days===1?" day":" days")+" to go");
+  document.getElementById('missionTask').textContent=mi[1];
+  document.getElementById('missionWhy').textContent=mi[2];
 }
 function renderProgress(){
   const dc=doneCount(),ni=nextIndex();
@@ -214,6 +293,18 @@ async function load(manual){
   }
   renderAll();
 }
+
+
+const HYPE=["Stop planning. Start filming.","Done beats perfect. Every time.","$100 each is just sitting there…","Future you is already proud. Catch up.","Nobody’s first video is good. Post it anyway.","Overthinking is not a content strategy.","Jan 14, 6 PM. Be there with a link."];
+let hypeIdx=0;
+function burst(n){
+ if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+ const canvas=document.getElementById('confetti'),ctx=canvas.getContext('2d');canvas.width=innerWidth;canvas.height=innerHeight;
+ const COLORS=["#ff0033","#ffd60a","#00c2ff","#7b2ff7","#00b36b","#ff4fa3","#2563ff"];let pieces=[];
+ for(let i=0;i<n;i++)pieces.push({x:innerWidth/2+(Math.random()-.5)*innerWidth*.7,y:-20-Math.random()*innerHeight*.3,w:6+Math.random()*8,h:8+Math.random()*10,vx:(Math.random()-.5)*3,vy:2.5+Math.random()*3.5,rot:Math.random()*Math.PI,vr:(Math.random()-.5)*.25,c:COLORS[i%COLORS.length]});
+ (function draw(){ctx.clearRect(0,0,canvas.width,canvas.height);pieces=pieces.filter(p=>p.y<canvas.height+30);pieces.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.rot+=p.vr;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot);ctx.fillStyle=p.c;ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h);ctx.restore()});if(pieces.length)requestAnimationFrame(draw);else ctx.clearRect(0,0,canvas.width,canvas.height)})();
+}
+document.getElementById('playBtn').addEventListener('click',()=>{burst(90);hypeIdx=(hypeIdx+1)%HYPE.length;document.getElementById('hypeLine').textContent=HYPE[hypeIdx];document.getElementById('playLabel').textContent=HYPE[hypeIdx];});
 renderAll();
 load();
 setInterval(renderCountdown,1000);
