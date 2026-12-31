@@ -1,48 +1,57 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
-<title>Liam Aiydn + Jayden · First Video</title>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;700;900&display=swap" rel=stylesheet>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Liam Aiydn + Jayden · First Video</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;700;900&display=swap" rel=stylesheet>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:radial-gradient(circle at 20% 0,#ff2e88,transparent 35%),radial-gradient(circle at 90% 10%,#00d4ff,transparent 30%),linear-gradient(160deg,#1a0033,#4b00a8 55%,#12002a);color:#fff;padding:28px 18px 60px}
-.wrap{max-width:980px;margin:auto}.kicker{letter-spacing:.18em;text-transform:uppercase;font-weight:900;color:#ffe600}
-h1{font-family:"Archivo Black",sans-serif;font-size:clamp(44px,9vw,92px);line-height:.9;margin:10px 0;text-shadow:4px 4px 0 #ff2e88}
-.sub{font-size:20px;font-weight:700}.reward{display:inline-block;background:#ffe600;color:#111;font-weight:900;padding:12px 18px;border-radius:999px;transform:rotate(-2deg);box-shadow:5px 5px 0 #ff2e88;margin:16px 0}
-.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}@media(max-width:640px){.tiles{grid-template-columns:repeat(2,1fr)}}
-.tile{background:#fff;color:#16002e;border-radius:20px;padding:18px;text-align:center;box-shadow:6px 6px 0 rgba(0,0,0,.35)}.tile b{font-family:"Archivo Black";font-size:clamp(36px,7vw,64px);display:block}
-.bar{height:18px;background:rgba(255,255,255,.25);border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#ffe600,#ff2e88,#00d4ff);width:0;transition:.4s}
-.mission{background:#00d4ff;color:#00131a;border-radius:20px;padding:18px;font-weight:900;font-size:20px;margin:20px 0;box-shadow:6px 6px 0 #ffe600}
-.step{border-radius:22px;padding:20px;margin:16px 0;box-shadow:7px 7px 0 rgba(0,0,0,.35)}
-.light{background:#fff7e6;color:#16002e}.dark{background:#16002e;color:#fff;border:3px solid #ff2e88}
-.next{outline:5px solid #ffe600}.done label{text-decoration:line-through;opacity:.65}
-label{font-weight:900;font-size:20px;display:flex;gap:12px;align-items:flex-start}input[type=checkbox]{width:26px;height:26px;accent-color:#ff2e88;flex:0 0 auto}
-textarea{width:100%;padding:14px;border-radius:14px;margin-top:12px;font:inherit;font-weight:700;border:0;min-height:64px}
-.light textarea{background:#16002e;color:#fff}.dark textarea{background:#fff;color:#16002e}
-.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}@media(max-width:640px){.rules{grid-template-columns:1fr}}
-.rule{background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.35);border-radius:18px;padding:16px;font-weight:900}
-</style><div class=wrap>
-<div class=kicker>Liam Aiydn + Jayden · First Video</div><h1>NO MORE<br>OVERTHINKING</h1>
-<div class=sub>Publish Thursday, January 14 at 6:00 PM. Done beats perfect.</div>
-<div class=reward>$100 EACH + PRIDE 🏆</div>
-<div class=tiles id=tiles></div><p id=total style="font-weight:900"></p>
-<div class=bar><i id=fill></i></div><p id=prog style="font-weight:900"></p>
-<div class=mission id=mission></div>
-<div class=rules><div class=rule>1. Rough is allowed</div><div class=rule>2. No re-editing forever</div><div class=rule>3. Post at zero</div></div>
-<h2 style="font-family:'Archivo Black';font-size:36px">10 STEPS TO PUBLISH</h2><div id=steps></div>
-</div><script>
-const target=new Date('2027-01-14T18:00:00-05:00');
-const steps=["Choose ONE email first, set up YouTube, CapCut, and any related accounts with it","Pick channel name, check available","First video idea, one sentence only","Who does what, filming, editing, thumbnail, Liam Aiydn / Jayden","Outline, hook in first 10 seconds","Film it rough, phone is fine","Edit light in CapCut, cut dead air only","Thumbnail, title, description","Upload private, watch once, fix only glaring errors","Publish Jan 14 6pm, share the link"];
+*{box-sizing:border-box}body{margin:0;background:#160a2e;color:#fff7ed;font-family:Archivo,system-ui,sans-serif;color-scheme:dark}
+.stripe{height:12px;background:linear-gradient(90deg,#ffd60a 0 16.6%,#ff4d6d 16.6% 33.3%,#22d3ee 33.3% 50%,#a3e635 50% 66.6%,#e879f9 66.6% 83.3%,#fb923c 83.3%)}
+.wrap{max-width:48rem;margin:auto;padding:24px 16px 60px}
+.eyebrow{color:#22d3ee;font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
+h1{font-family:"Archivo Black";text-transform:uppercase;font-size:clamp(36px,8vw,48px);line-height:1;margin:12px 0}h1 span{color:#ffd60a}
+.sub{color:#c9b8f5;font-weight:500}.sub b{color:#fff7ed}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
+.tile{border-radius:20px;padding:16px 6px;text-align:center;box-shadow:0 6px 0 rgba(0,0,0,.35)}
+.tile b{font-family:"Archivo Black";font-size:clamp(36px,8vw,60px);display:block;line-height:1;font-variant-numeric:tabular-nums}
+.tile i{font-style:normal;font-weight:900;text-transform:uppercase;font-size:12px;letter-spacing:.12em}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.pill{font-family:"Archivo Black";text-transform:uppercase;padding:10px 14px;border-radius:999px;font-size:13px}
+.reward{background:#ffd60a;color:#160a2e;transform:rotate(-2deg)}.p2{background:#241145;box-shadow:inset 0 0 0 2px #452a7d;color:#22d3ee;transform:rotate(1deg)}.p3{background:#241145;box-shadow:inset 0 0 0 2px #452a7d;color:#a3e635;transform:rotate(-1deg)}
+.prog{font-family:"Archivo Black";text-transform:uppercase;margin-top:24px}
+.bar{height:20px;background:#241145;box-shadow:inset 0 0 0 2px #452a7d;border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:#a3e635;width:0}
+.step{border-radius:20px;padding:20px;margin:16px 0;box-shadow:0 6px 0 rgba(0,0,0,.35)}
+.light{background:#fff7ed;color:#160a2e;box-shadow:inset 0 0 0 2px #160a2e,0 6px 0 rgba(0,0,0,.35)}
+.dark{background:#0d0521;color:#fff7ed;box-shadow:inset 0 0 0 2px #6d28d9,0 6px 0 rgba(0,0,0,.35)}
+.next{box-shadow:inset 0 0 0 4px #ff4d6d,0 6px 0 rgba(0,0,0,.35)}
+.head{display:flex;gap:14px;align-items:center}.badge{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:"Archivo Black";flex:0 0 auto}
+.title{font-family:"Archivo Black";text-transform:uppercase;font-size:clamp(18px,4vw,20px)}
+.done .title{text-decoration:line-through}.light.done .title{color:#3f7a00}.dark.done .title{color:#a3e635}
+.nextbadge{background:#ffd60a;color:#160a2e;font-weight:900;text-transform:uppercase;font-size:11px;padding:4px 8px;border-radius:999px}
+textarea{width:100%;padding:14px;border-radius:14px;margin-top:14px;font:inherit;font-weight:700;border:0;min-height:64px}
+.light textarea{background:#160a2e;color:#fff7ed}.light textarea::placeholder{color:#a58fd6}
+.dark textarea{background:#fff7ed;color:#160a2e}.dark textarea::placeholder{color:#7a63ad}
+.check{display:flex;gap:10px;align-items:center;margin-top:12px;font-weight:900;text-transform:uppercase;font-size:13px}
+input[type=checkbox]{width:24px;height:24px;accent-color:#ff4d6d}
+</style><div class=stripe></div><div class=wrap>
+<div class=eyebrow>Liam Aiydn + Jayden · first video</div>
+<h1>No more<br><span>overthinking.</span></h1>
+<p class=sub>First video publishes <b>Thursday, January 14, 2027 at 6:00 PM</b>. Done beats perfect.</p>
+<div class=tiles id=tiles></div>
+<div class=pills><span class="pill reward">Reward: $100 each + pride</span><span class="pill p2">Phone is fine</span><span class="pill p3">No re-editing after publish</span></div>
+<div class=prog id=prog></div><div class=bar><i id=fill></i></div>
+<div id=steps></div></div>
+<script>
+const target=1799967600000;
+const steps=["Choose ONE email first, set up YouTube, CapCut, and any related accounts with it","Pick channel name, check available","First video idea, one sentence only","Who does what, filming, editing, thumbnail","Outline, hook in first 10 seconds","Film it rough, phone is fine","Edit light in CapCut, cut dead air only","Thumbnail, title, description","Upload private, watch once, fix only glaring errors","Publish Jan 14 6pm, share the link"];
+const badge=[["#ffd60a","#160a2e"],["#ff4d6d","#fff"],["#22d3ee","#160a2e"],["#a3e635","#160a2e"],["#fb923c","#160a2e"],["#e879f9","#160a2e"],["#38bdf8","#160a2e"],["#facc15","#160a2e"],["#4ade80","#160a2e"],["#ff4d6d","#fff"]];
+const tile=[["#6d28d9","#fff"],["#ff4d6d","#fff"],["#ffd60a","#160a2e"],["#22d3ee","#160a2e"]];
 let state={steps:{}};
 async function load(){try{state=await(await fetch('/api/state')).json()}catch{}render()}
 async function save(){try{await fetch('/api/state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(state)})}catch{}}
-function render(){let s=Math.max(0,Math.floor((target-Date.now())/1000)),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),se=s%60;
-tiles.innerHTML=[[d,'DAYS'],[h,'HOURS'],[m,'MINUTES'],[se,'SECONDS']].map(x=>`<div class=tile><b>${x[0]}</b>${x[1]}</div>`).join('');
-total.textContent=Math.floor(s/3600)+' total hours left';
+function render(){let s=Math.max(0,Math.floor((target-Date.now())/1000)),v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60],lab=['days','hours','minutes','seconds'];
+tiles.innerHTML=v.map((x,i)=>`<div class=tile style="background:${tile[i][0]};color:${tile[i][1]}"><b>${x}</b><i>${lab[i]}</i></div>`).join('');
 let done=steps.filter((_,i)=>state.steps[i]?.done).length;prog.textContent=done+' of 10 steps done';fill.style.width=(done*10)+'%';
-mission.textContent=d>10?'Daily mission: finish step 1, one email, all accounts.':d>7?'Daily mission: film one rough take.':d>3?'Daily mission: edit light, thumbnail simple.':d>0?'Daily mission: upload private, watch once.':'TIME. Publish now.';
-let next=steps.findIndex((_,i)=>!state.steps[i]?.done);stepsEl=document.getElementById('steps');stepsEl.innerHTML='';
-steps.forEach((t,i)=>{let div=document.createElement('div');div.className='step '+(i%2?'dark':'light')+(i===next?' next':'')+(state.steps[i]?.done?' done':'');
-div.innerHTML=`<label><input type=checkbox ${state.steps[i]?.done?'checked':''}><span>Step ${i+1}. ${t}${i===next?' · DO THIS ONE NEXT':''}</span></label><textarea placeholder="Type it here, saves live for Liam Aiydn and Jayden">${state.steps[i]?.text||''}</textarea>`;
-div.querySelector('input').onchange=e=>{state.steps[i]={...state.steps[i],done:e.target.checked};save();render()};
-div.querySelector('textarea').oninput=e=>{state.steps[i]={...state.steps[i],text:e.target.value};clearTimeout(window._t);window._t=setTimeout(save,600)};
-stepsEl.append(div)})}
+let next=steps.findIndex((_,i)=>!state.steps[i]?.done);let el=document.getElementById('steps');el.innerHTML='';
+steps.forEach((t,i)=>{let d=document.createElement('div');d.className='step '+(i%2?'dark':'light')+(i===next?' next':'')+(state.steps[i]?.done?' done':'');
+d.innerHTML=`<div class=head><div class=badge style="background:${badge[i][0]};color:${badge[i][1]}">${state.steps[i]?.done?'✓':i+1}</div><div class=title>${t}</div>${i===next?'<span class=nextbadge>Do this one next</span>':''}</div><textarea placeholder="Type it here, saves live for Liam Aiydn and Jayden">${state.steps[i]?.text||''}</textarea><label class=check><input type=checkbox ${state.steps[i]?.done?'checked':''}> Done</label>`;
+d.querySelector('input').onchange=e=>{state.steps[i]={...state.steps[i],done:e.target.checked};save();render()};
+d.querySelector('textarea').oninput=e=>{state.steps[i]={...state.steps[i],text:e.target.value};clearTimeout(window._t);window._t=setTimeout(save,600)};
+el.append(d)})}
 load();setInterval(()=>{if(document.activeElement.tagName!=='TEXTAREA')render()},1000);
 </script></html>
