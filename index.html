@@ -1,0 +1,49 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Liam Aiydn + Jayden · First Video</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:linear-gradient(135deg,#2b0057,#7b00ff,#ff2e88);color:#fff;padding:24px}
+h1{font-size:42px;margin:0} .tiles{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+.tile{background:#fff;color:#111;border-radius:16px;padding:16px 20px;text-align:center;min-width:80px}
+.tile b{font-size:40px;display:block}
+.step{border-radius:16px;padding:16px;margin:14px 0}
+.light{background:#fff7e6;color:#111}.dark{background:#16002e;color:#fff;border:2px solid #ff2e88}
+textarea{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;margin-top:8px}
+.light textarea{background:#16002e;color:#fff}.dark textarea{background:#fff;color:#111}
+label{font-weight:700;font-size:18px}
+</style>
+<p>Liam Aiydn + Jayden · first video</p><h1>NO MORE OVERTHINKING</h1>
+<p>Publish January 14 at 6:00 PM · Reward $100 each, plus pride</p>
+<div class=tiles id=tiles></div><p id=prog></p><div id=steps></div>
+<script>
+const target=new Date('2027-01-14T18:00:00-05:00');
+const steps=[
+"Choose ONE email first, set up YouTube, CapCut, and any related accounts with it",
+"Pick channel name, check available",
+"First video idea, one sentence only",
+"Who does what, filming, editing, thumbnail",
+"Outline, hook in first 10 seconds",
+"Film it rough, phone is fine",
+"Edit light in CapCut, cut dead air only",
+"Thumbnail, title, description",
+"Upload private, watch once, fix only glaring errors",
+"Publish Jan 14 6pm, share the link"];
+let state={steps:{}};
+async function load(){try{state=await(await fetch('/api/state')).json()}catch{} render()}
+async function save(){await fetch('/api/state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(state)})}
+function render(){
+ let s=Math.max(0,Math.floor((target-Date.now())/1000));
+ let d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),se=s%60;
+ tiles.innerHTML=[[d,'days'],[h,'hours'],[m,'minutes'],[se,'seconds']].map(x=>`<div class=tile><b>${x[0]}</b>${x[1]}</div>`).join('');
+ let done=steps.filter((_,i)=>state.steps[i]?.done).length;
+ prog.textContent=done+' of 10 steps done';
+ stepsEl=document.getElementById('steps');stepsEl.innerHTML='';
+ steps.forEach((t,i)=>{
+  let div=document.createElement('div');div.className='step '+(i%2?'dark':'light');
+  div.innerHTML=`<label><input type=checkbox ${state.steps[i]?.done?'checked':''}> Step ${i+1}. ${t}</label><textarea placeholder="Type it here, saves live for both of you">${state.steps[i]?.text||''}</textarea>`;
+  div.querySelector('input').onchange=e=>{state.steps[i]={...state.steps[i],done:e.target.checked};save();render()};
+  div.querySelector('textarea').oninput=e=>{state.steps[i]={...state.steps[i],text:e.target.value};clearTimeout(window._t);window._t=setTimeout(save,600)};
+  stepsEl.append(div);
+ });
+}
+load();setInterval(()=>{if(document.activeElement.tagName!=='TEXTAREA')render()},1000);
+</script></html>
