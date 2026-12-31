@@ -1,49 +1,48 @@
 <!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
 <title>Liam Aiydn + Jayden · First Video</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;700;900&display=swap" rel=stylesheet>
 <style>
-body{margin:0;font-family:system-ui,sans-serif;background:linear-gradient(135deg,#2b0057,#7b00ff,#ff2e88);color:#fff;padding:24px}
-h1{font-size:42px;margin:0} .tiles{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
-.tile{background:#fff;color:#111;border-radius:16px;padding:16px 20px;text-align:center;min-width:80px}
-.tile b{font-size:40px;display:block}
-.step{border-radius:16px;padding:16px;margin:14px 0}
-.light{background:#fff7e6;color:#111}.dark{background:#16002e;color:#fff;border:2px solid #ff2e88}
-textarea{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;margin-top:8px}
-.light textarea{background:#16002e;color:#fff}.dark textarea{background:#fff;color:#111}
-label{font-weight:700;font-size:18px}
-</style>
-<p>Liam Aiydn + Jayden · first video</p><h1>NO MORE OVERTHINKING</h1>
-<p>Publish January 14 at 6:00 PM · Reward $100 each, plus pride</p>
-<div class=tiles id=tiles></div><p id=prog></p><div id=steps></div>
-<script>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:radial-gradient(circle at 20% 0,#ff2e88,transparent 35%),radial-gradient(circle at 90% 10%,#00d4ff,transparent 30%),linear-gradient(160deg,#1a0033,#4b00a8 55%,#12002a);color:#fff;padding:28px 18px 60px}
+.wrap{max-width:980px;margin:auto}.kicker{letter-spacing:.18em;text-transform:uppercase;font-weight:900;color:#ffe600}
+h1{font-family:"Archivo Black",sans-serif;font-size:clamp(44px,9vw,92px);line-height:.9;margin:10px 0;text-shadow:4px 4px 0 #ff2e88}
+.sub{font-size:20px;font-weight:700}.reward{display:inline-block;background:#ffe600;color:#111;font-weight:900;padding:12px 18px;border-radius:999px;transform:rotate(-2deg);box-shadow:5px 5px 0 #ff2e88;margin:16px 0}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}@media(max-width:640px){.tiles{grid-template-columns:repeat(2,1fr)}}
+.tile{background:#fff;color:#16002e;border-radius:20px;padding:18px;text-align:center;box-shadow:6px 6px 0 rgba(0,0,0,.35)}.tile b{font-family:"Archivo Black";font-size:clamp(36px,7vw,64px);display:block}
+.bar{height:18px;background:rgba(255,255,255,.25);border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#ffe600,#ff2e88,#00d4ff);width:0;transition:.4s}
+.mission{background:#00d4ff;color:#00131a;border-radius:20px;padding:18px;font-weight:900;font-size:20px;margin:20px 0;box-shadow:6px 6px 0 #ffe600}
+.step{border-radius:22px;padding:20px;margin:16px 0;box-shadow:7px 7px 0 rgba(0,0,0,.35)}
+.light{background:#fff7e6;color:#16002e}.dark{background:#16002e;color:#fff;border:3px solid #ff2e88}
+.next{outline:5px solid #ffe600}.done label{text-decoration:line-through;opacity:.65}
+label{font-weight:900;font-size:20px;display:flex;gap:12px;align-items:flex-start}input[type=checkbox]{width:26px;height:26px;accent-color:#ff2e88;flex:0 0 auto}
+textarea{width:100%;padding:14px;border-radius:14px;margin-top:12px;font:inherit;font-weight:700;border:0;min-height:64px}
+.light textarea{background:#16002e;color:#fff}.dark textarea{background:#fff;color:#16002e}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}@media(max-width:640px){.rules{grid-template-columns:1fr}}
+.rule{background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.35);border-radius:18px;padding:16px;font-weight:900}
+</style><div class=wrap>
+<div class=kicker>Liam Aiydn + Jayden · First Video</div><h1>NO MORE<br>OVERTHINKING</h1>
+<div class=sub>Publish Thursday, January 14 at 6:00 PM. Done beats perfect.</div>
+<div class=reward>$100 EACH + PRIDE 🏆</div>
+<div class=tiles id=tiles></div><p id=total style="font-weight:900"></p>
+<div class=bar><i id=fill></i></div><p id=prog style="font-weight:900"></p>
+<div class=mission id=mission></div>
+<div class=rules><div class=rule>1. Rough is allowed</div><div class=rule>2. No re-editing forever</div><div class=rule>3. Post at zero</div></div>
+<h2 style="font-family:'Archivo Black';font-size:36px">10 STEPS TO PUBLISH</h2><div id=steps></div>
+</div><script>
 const target=new Date('2027-01-14T18:00:00-05:00');
-const steps=[
-"Choose ONE email first, set up YouTube, CapCut, and any related accounts with it",
-"Pick channel name, check available",
-"First video idea, one sentence only",
-"Who does what, filming, editing, thumbnail",
-"Outline, hook in first 10 seconds",
-"Film it rough, phone is fine",
-"Edit light in CapCut, cut dead air only",
-"Thumbnail, title, description",
-"Upload private, watch once, fix only glaring errors",
-"Publish Jan 14 6pm, share the link"];
+const steps=["Choose ONE email first, set up YouTube, CapCut, and any related accounts with it","Pick channel name, check available","First video idea, one sentence only","Who does what, filming, editing, thumbnail, Liam Aiydn / Jayden","Outline, hook in first 10 seconds","Film it rough, phone is fine","Edit light in CapCut, cut dead air only","Thumbnail, title, description","Upload private, watch once, fix only glaring errors","Publish Jan 14 6pm, share the link"];
 let state={steps:{}};
-async function load(){try{state=await(await fetch('/api/state')).json()}catch{} render()}
-async function save(){await fetch('/api/state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(state)})}
-function render(){
- let s=Math.max(0,Math.floor((target-Date.now())/1000));
- let d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),se=s%60;
- tiles.innerHTML=[[d,'days'],[h,'hours'],[m,'minutes'],[se,'seconds']].map(x=>`<div class=tile><b>${x[0]}</b>${x[1]}</div>`).join('');
- let done=steps.filter((_,i)=>state.steps[i]?.done).length;
- prog.textContent=done+' of 10 steps done';
- stepsEl=document.getElementById('steps');stepsEl.innerHTML='';
- steps.forEach((t,i)=>{
-  let div=document.createElement('div');div.className='step '+(i%2?'dark':'light');
-  div.innerHTML=`<label><input type=checkbox ${state.steps[i]?.done?'checked':''}> Step ${i+1}. ${t}</label><textarea placeholder="Type it here, saves live for both of you">${state.steps[i]?.text||''}</textarea>`;
-  div.querySelector('input').onchange=e=>{state.steps[i]={...state.steps[i],done:e.target.checked};save();render()};
-  div.querySelector('textarea').oninput=e=>{state.steps[i]={...state.steps[i],text:e.target.value};clearTimeout(window._t);window._t=setTimeout(save,600)};
-  stepsEl.append(div);
- });
-}
+async function load(){try{state=await(await fetch('/api/state')).json()}catch{}render()}
+async function save(){try{await fetch('/api/state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(state)})}catch{}}
+function render(){let s=Math.max(0,Math.floor((target-Date.now())/1000)),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),se=s%60;
+tiles.innerHTML=[[d,'DAYS'],[h,'HOURS'],[m,'MINUTES'],[se,'SECONDS']].map(x=>`<div class=tile><b>${x[0]}</b>${x[1]}</div>`).join('');
+total.textContent=Math.floor(s/3600)+' total hours left';
+let done=steps.filter((_,i)=>state.steps[i]?.done).length;prog.textContent=done+' of 10 steps done';fill.style.width=(done*10)+'%';
+mission.textContent=d>10?'Daily mission: finish step 1, one email, all accounts.':d>7?'Daily mission: film one rough take.':d>3?'Daily mission: edit light, thumbnail simple.':d>0?'Daily mission: upload private, watch once.':'TIME. Publish now.';
+let next=steps.findIndex((_,i)=>!state.steps[i]?.done);stepsEl=document.getElementById('steps');stepsEl.innerHTML='';
+steps.forEach((t,i)=>{let div=document.createElement('div');div.className='step '+(i%2?'dark':'light')+(i===next?' next':'')+(state.steps[i]?.done?' done':'');
+div.innerHTML=`<label><input type=checkbox ${state.steps[i]?.done?'checked':''}><span>Step ${i+1}. ${t}${i===next?' · DO THIS ONE NEXT':''}</span></label><textarea placeholder="Type it here, saves live for Liam Aiydn and Jayden">${state.steps[i]?.text||''}</textarea>`;
+div.querySelector('input').onchange=e=>{state.steps[i]={...state.steps[i],done:e.target.checked};save();render()};
+div.querySelector('textarea').oninput=e=>{state.steps[i]={...state.steps[i],text:e.target.value};clearTimeout(window._t);window._t=setTimeout(save,600)};
+stepsEl.append(div)})}
 load();setInterval(()=>{if(document.activeElement.tagName!=='TEXTAREA')render()},1000);
 </script></html>
